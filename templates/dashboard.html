@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colour Palette Manager</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            width: 100%;
+            overflow: hidden;
+            background: linear-gradient(135deg, #ff6a88, #f2c38b, #6ad6c5, #43a1ff);
+            background-size: 300% 300%;
+            animation: gradientMove 15s ease infinite;
+            position: relative;
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .rings {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 2000px;
+            height: 2000px;
+            transform: translate(-50%, -50%);
+            border-radius: 50%;
+            background: radial-gradient(circle,
+                rgba(255, 255, 255, 0.15) 0%,
+                rgba(255, 255, 255, 0.08) 40%,
+                rgba(255, 255, 255, 0.03) 70%,
+                transparent 100%
+            );
+        }
+
+        .navbar {
+            width: 100%;
+            padding: 18px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: 600;
+            color: white;
+            backdrop-filter: blur(15px);
+            background: rgba(255, 255, 255, 0.15);
+            position: relative;
+        }
+
+        .profile-area {
+            position: absolute;
+            right: 25px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            border-radius: 30px;
+            cursor: pointer;
+            background: rgba(255,255,255,0.30);  /* 🌟 highlight background */
+            backdrop-filter: blur(10px);
+        }
+
+        .profile-area span {
+            font-size: 14px;
+            color: white;
+            font-weight: 600;
+        }
+
+        .profile-icon {
+            font-size: 18px;
+            color: white;
+        }
+
+        .dropdown {
+            position: absolute;
+            right: 15px;
+            top: 60px;
+            width: 160px;
+            display: none;
+            background: rgba(255,255,255,0.75);
+            backdrop-filter: blur(12px);
+            border-radius: 12px;
+            padding: 10px 0;
+        }
+
+        .dropdown a {
+            display: block;
+            padding: 10px 14px;
+            text-decoration: none;
+            color: #000;
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .dropdown a:hover {
+            background: rgba(255,255,255,0.95);
+        }
+
+        .center {
+            position: absolute;
+            top: 55%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: white;
+        }
+
+        .center h1 {
+            font-size: 58px;
+            font-weight: 700;
+        }
+
+        .center h2 {
+            font-size: 44px;
+            font-weight: 700;
+            margin-top: 8px;
+        }
+
+        .tagline {
+            margin-top: 12px;
+            font-size: 18px;
+            font-weight: 300;
+        }
+
+        .btns {
+            margin-top: 35px;
+            display: flex;
+            gap: 22px;
+            justify-content: center;
+        }
+
+        .btns button {
+            padding: 15px 45px;
+            font-size: 19px;
+            font-weight: 600;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            color: white;
+            background: linear-gradient(135deg, #ff00c8, #7928ff);
+            transition: 0.2s;
+        }
+
+        .btns button:hover {
+            transform: translateY(-3px);
+            opacity: 0.9;
+        }
+    </style>
+
+    <script>
+        function toggleDropdown() {
+            const drop = document.getElementById("dropdownMenu");
+            drop.style.display = drop.style.display === "block" ? "none" : "block";
+        }
+    </script>
+
+</head>
+
+<body>
+
+<div class="rings"></div>
+
+<div class="navbar">
+    Colour Palette Manager
+
+    <!-- Username + Icon Badge -->
+    <div class="profile-area" onclick="toggleDropdown()">
+        <span>{{ username }}</span>
+        <div class="profile-icon">👤</div>
+    </div>
+
+    <div class="dropdown" id="dropdownMenu">
+        <a href="/logout">Logout</a>
+        <a href="/delete_account">Delete Account</a>
+    </div>
+</div>
+
+<div class="center">
+    <h1>Welcome to Your</h1>
+    <h2> Hue Space 🎨</h2>
+
+    <div class="tagline">
+        Craft your shades, shape your palette, and colour your creativity.
+    </div>
+
+    <div class="btns">
+        <button onclick="location.href='/add_hue'">Add Hue</button>
+        <button onclick="location.href='/hue_gallery'">Hue Gallery</button>
+    </div>
+</div>
+
+</body>
+</html>

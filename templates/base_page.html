@@ -1,0 +1,271 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Colour Palette Saver - Login</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', Arial, sans-serif;
+
+            background: radial-gradient(at 20% 30%, #ff7eb3, transparent 50%),
+                radial-gradient(at 80% 20%, #65d6ff, transparent 50%),
+                radial-gradient(at 50% 80%, #ffef9f, transparent 50%),
+                radial-gradient(at 20% 80%, #b59dff, transparent 50%),
+                radial-gradient(at 80% 70%, #ff9a62, transparent 50%),
+                #1a1a1a;
+            background-blend-mode: screen;
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        .container {
+            display: flex;
+            width: 80%;
+            max-width: 850px;
+            background: rgba(255, 255, 255, 0.22);
+            backdrop-filter: blur(13px);
+            border-radius: 18px;
+            padding: 30px 35px;
+            gap: 20px;
+            /* 🔥 Reduced gap */
+            box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.3);
+        }
+
+
+        .left {
+            width: 48%;
+            color: black;
+            /* 🔥 Text Highlight */
+        }
+
+        .left h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .left p {
+            font-size: 18px;
+            margin-top: 0;
+        }
+
+
+        .right {
+            width: 48%;
+            color: black;
+            /* 🔥 Make labels black */
+        }
+
+        label {
+            font-weight: 600;
+        }
+
+        input {
+            width: 95%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #555;
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+
+
+        .login-btn {
+            width: 50%;
+            /* 🔥 Smaller button */
+            padding: 10px;
+            background: linear-gradient(45deg, #ff00a8, #7a00ff);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 17px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .login-btn:hover {
+            transform: scale(1.07);
+            box-shadow: 0 0 12px rgba(255, 255, 255, 0.9);
+        }
+
+        .register-text {
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        .register-btn {
+            background: none;
+            border: none;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="left">
+            <h1>Colour Palette Saver</h1>
+            <p>Save, generate, and manage your favorite color palettes effortlessly.</p>
+        </div>
+
+
+        <div class="right">
+            <form action="/login" method="POST">
+                <label>Email</label><br>
+                <input type="email" name="email" placeholder="Enter email" required><br>
+
+                <label>Password</label><br>
+                <input type="password" name="password" placeholder="Enter password" required><br>
+
+                <button class="login-btn">Login</button>
+
+                <p class="register-text">Don't have an account?
+                    <a href="/register" class="register-btn">Register</a>
+                </p>
+            </form>
+
+        </div>
+    </div>
+</body>
+
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Colour Palette Saver - Login</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', Arial, sans-serif;
+
+            background: radial-gradient(at 20% 30%, #ff7eb3, transparent 50%),
+                        radial-gradient(at 80% 20%, #65d6ff, transparent 50%),
+                        radial-gradient(at 50% 80%, #ffef9f, transparent 50%),
+                        radial-gradient(at 20% 80%, #b59dff, transparent 50%),
+                        radial-gradient(at 80% 70%, #ff9a62, transparent 50%),
+                        #1a1a1a;
+            background-blend-mode: screen;
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            display: flex;
+            width: 80%;
+            max-width: 850px;
+            background: rgba(255, 255, 255, 0.22);
+            backdrop-filter: blur(13px);
+            border-radius: 18px;
+            padding: 30px 35px;
+            gap: 20px;
+            box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .left {
+            width: 48%;
+            color: black;
+        }
+
+        .left h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .left p {
+            font-size: 18px;
+            margin-top: 0;
+        }
+
+        .right {
+            width: 48%;
+            color: black;
+        }
+
+        input {
+            width: 95%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #555;
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+
+        .login-btn {
+            width: 50%;
+            padding: 10px;
+            background: linear-gradient(45deg, #ff00a8, #7a00ff);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 17px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .login-btn:hover {
+            transform: scale(1.07);
+            box-shadow: 0 0 12px rgba(255, 255, 255, 0.9);
+        }
+
+        .register-btn {
+            text-decoration: underline;
+            background: none;
+            border: none;
+            color: black;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="left">
+            <h1>Colour Palette Saver</h1>
+            <p>Save, generate, and manage your favorite color palettes effortlessly.</p>
+        </div>
+
+        <div class="right">
+            <form action="/login" method="POST">
+
+                <label>Email</label><br>
+                <input type="email" name="email" placeholder="Enter email" required><br>
+
+                <label>Password</label><br>
+                <input type="password" name="password" placeholder="Enter password" required><br>
+
+                <button class="login-btn">Login</button>
+
+                <p>Don't have an account?
+                    <a href="/register" class="register-btn">Register</a>
+                </p>
+
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
